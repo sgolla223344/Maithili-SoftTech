@@ -1,6 +1,4 @@
-import { useState, useEffect
-
-    } from "react";
+import { useState, useEffect } from "react";
 /* ─── COMPANY SVG LOGOS ──────────────────────────────────────── */
 const Logo = ({ name }) => {
   const logos = {
@@ -692,9 +690,9 @@ export default function App() {
                 Have questions about a course, batch schedule, or pricing? Fill out the form and I'll personally get back to you within 24 hours.
               </p>
               {[
-                { i: "\uD83D\uDCE7", l: "Email", v: "trainer@maithilisofttech.com" },
-                { i: "\uD83D\uDCDE", l: "Phone / WhatsApp", v: "+91 90000 00000" },
-                { i: "\uD83D\uDCCD", l: "Location", v: "Hyderabad, India (Online Worldwide)" },
+                { i: "\uD83D\uDCE7", l: "Email", v: "saidugolla5@gmail.com" },
+                { i: "\uD83D\uDCDE", l: "Phone / WhatsApp", v: "+91 90143 97303" },
+                { i: "\uD83D\uDCCD", l: "Location", v: "Hyderabad,Bangalore,Chennai,Mumbai, India (Online Worldwide)" },
                 { i: "\u25B6", l: "YouTube", v: "youtube.com/@MaithiliSoftTech" },
                 { i: "\uD83D\uDD50", l: "Response Time", v: "Within 24 hours on weekdays" },
               ].map(c => (
